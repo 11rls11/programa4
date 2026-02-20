@@ -1,0 +1,18 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Programa 4</title>
+</head>
+<body>
+<script>
+    async function obtenerJSON() {
+        const respuesta = await fetch("http://openlibrary.org/subjects/love.json");
+        const datos = await respuesta.json();
+        let d = document.createElement("p");
+        d.textContent=datos.works[0].title;
+        document.getElementById("encabezado").appendChild(d);
+    }
+</script>
+</body>
+</html>
